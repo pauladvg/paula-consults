@@ -455,7 +455,7 @@ html,body{margin:0;background:#fff}
 .pdv-card-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:-4px;border-radius:4px}
 .pdv-card-toggle .pdv-acc-icon{width:12px;height:12px}
 .pdv-card-toggle.is-open .pdv-acc-icon::after{transform:rotate(90deg) scaleX(0)}
-.pdv-card-more.is-open + .pdv-card-toggle{margin-top:0}
+.pdv-card-more.is-open + .pdv-card-toggle{margin-top:-14px}
 @media (max-width:1000px){.pdv-cards{grid-template-columns:minmax(0,1fr)}}
 
 /* ---------- Logo: big asterisk + name on two lines, in capitals ---------- */
